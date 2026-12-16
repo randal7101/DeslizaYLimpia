@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- tarjeta de atrás (inclinada a la izquierda, roja) -->
+    <path android:fillColor="#FFE5484D"
+        android:pathData="M30,40 L58,33 L66,66 L38,73 Z" />
+    <!-- tarjeta de adelante (blanca) con una montaña -->
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M44,32 h26 a4,4 0 0 1 4,4 v36 a4,4 0 0 1 -4,4 h-26 a4,4 0 0 1 -4,-4 v-36 a4,4 0 0 1 4,-4 z" />
+    <path android:fillColor="#FF4F7CFF"
+        android:pathData="M44,66 L52,54 L58,61 L62,56 L70,66 Z" />
+    <path android:fillColor="#FFFFC857"
+        android:pathData="M63,44 m-4,0 a4,4 0 1 0 8,0 a4,4 0 1 0 -8,0" />
+    <!-- corazón verde -->
+    <path android:fillColor="#FF2FBF71"
+        android:pathData="M78,70 c-2,-3 -7,-2 -7,2 c0,4 7,8 7,8 c0,0 7,-4 7,-8 c0,-4 -5,-5 -7,-2 z" />
+</vector>

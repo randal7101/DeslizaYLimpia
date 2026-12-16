@@ -1,0 +1,43 @@
+DESLIZA Y LIMPIA - app para Android 11 o más nuevo
+=================================================
+
+Revisa tu carrete foto por foto:
+  - Desliza a la IZQUIERDA  -> borrar
+  - Desliza a la DERECHA    -> conservar
+  - Desliza hacia ARRIBA    -> mover a un álbum (existente o nuevo)
+  - Botón ↩                 -> deshacer
+  - Toca la foto            -> abrirla (en videos, reproducirlo)
+
+Nada se borra hasta que tocas "Aplicar". Entonces Android muestra UNA sola
+confirmación con todas las fotos marcadas, y van a la papelera del teléfono
+(se pueden recuperar durante 30 días). La app recuerda lo que ya revisaste,
+así que puedes seguir otro día donde te quedaste.
+
+FORMA FÁCIL: QUE GITHUB CREE EL APK (con GitHub Desktop)
+1. Instala GitHub Desktop (desktop.github.com) e inicia sesión con tu cuenta de GitHub.
+2. File > Add local repository... > elige esta carpeta (DeslizaYLimpia).
+   Si dice que no es un repositorio, haz clic en "create a repository" y luego en "Create repository".
+3. Arriba toca "Publish repository". QUITA la marca de "Keep this code private" y toca "Publish repository".
+4. Espera unos 5 minutos: GitHub compila la app solo.
+5. En el teléfono abre:  github.com/TU-USUARIO/DeslizaYLimpia/releases/latest
+   y toca DeslizaYLimpia.apk para descargarla e instalarla.
+(Puedes ver el avance en github.com/TU-USUARIO/DeslizaYLimpia/actions)
+
+OTRA FORMA: CREAR EL APK EN TU COMPUTADORA CON ANDROID STUDIO
+1. Descarga e instala Android Studio (gratis): developer.android.com/studio
+2. Abre Android Studio > "Open" y elige esta carpeta (DeslizaYLimpia).
+3. Espera a que termine de preparar el proyecto (abajo dice "Gradle sync").
+   La primera vez descarga lo necesario de internet y puede tardar varios minutos.
+   Si pregunta por el SDK o pide aceptar licencias, acepta.
+4. Menú Build > Build App Bundle(s) / APK(s) > Build APK(s).
+5. Cuando termine, haz clic en "locate": ahí está app-debug.apk
+   (carpeta app\build\outputs\apk\debug).
+
+CÓMO INSTALARLO EN EL TELÉFONO
+1. Pasa app-debug.apk al teléfono (cable USB, Google Drive, o mandándotelo por WhatsApp).
+2. Ábrelo desde el teléfono. Android pedirá permitir "instalar apps desconocidas"
+   para esa app (Archivos, Drive o WhatsApp): actívalo y vuelve.
+3. Instalar. Si Play Protect avisa que la app es desconocida, elige "Instalar de todas formas".
+
+Otra forma: activa la "Depuración USB" en el teléfono, conéctalo con cable
+y en Android Studio presiona el botón ▶ (Run). Se instala y abre sola.
